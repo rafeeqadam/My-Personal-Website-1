@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="My Personal Gallery">
+    <meta name="author" content="My Personal Website">
+
+    <title>Gallery | My Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <div class="logo">
+            My Personal Website
+        </div>
+
+        <nav>
+            <a class="nav-link" href="index.html">🏠 Home</a>
+            <a class="nav-link" href="background.html">Background</a>
+            <a class="nav-link" href="education.html">Education</a>
+            <a class="nav-link" href="family.html">Family</a>
+            <a class="nav-link" href="friends.html">Friends</a>
+            <a class="nav-link" href="hobby.html">Hobby</a>
+            <a class="nav-link" href="interest.html">Interest</a>
+            <a class="nav-link active" href="gallery.html">Gallery</a>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- GALLERY HERO -->
+
+    <section class="gallery-hero">
+
+        <p>A COLLECTION OF MEMORIES</p>
+
+        <h1>My Gallery</h1>
+
+        <p>
+            A visual collection of my favourite memories.
+        </p>
+
+    </section>
+
+
+    <!-- IMAGE TABLE -->
+
+    
+<!-- COMPLEX GALLERY TABLE -->
+
+<section class="content-container gallery-section">
+
+    <div class="gallery-table-wrapper">
+
+        <table class="gallery-table">
+
+            <tbody>
+
+                <!-- ROW 1 -->
+
+                <tr>
+
+                    <!-- LARGE IMAGE -->
+                    <td colspan="2" rowspan="2"
+                        class="featured-cell">
+
+                        <img src="images/gallery1.jpg"
+                             alt="Gallery Image 1">
+
+                    </td>
+
+                    <!-- IMAGE 2 -->
+                    <td rowspan="2">
+
+                        <img src="images3/gallery2.jpg"
+                             alt="Gallery Image 2">
+
+                    </td>
+
+                    <!-- IMAGE 3 -->
+                    <td>
+
+                        <img src="images3/gallery3.jpg"
+                             alt="Gallery Image 3">
+
+                    </td>
+
+                </tr>
+
+
+                <!-- ROW 2 -->
+
+                <tr>
+
+                    <td>
+
+                        <img src="images3/gallery4.jpg"
+                             alt="Gallery Image 4">
+
+                    </td>
+
+                </tr>
+
+
+                <!-- ROW 3 -->
+
+                <tr>
+
+                    <td>
+
+                        <img src="images3/gallery5.jpg"
+                             alt="Gallery Image 5">
+
+                    </td>
+
+                    <td>
+
+                        <img src="images3/gallery6.jpg"
+                             alt="Gallery Image 6">
+
+                    </td>
+
+                    <td>
+
+                        <img src="images3/gallery7.jpg"
+                             alt="Gallery Image 7">
+
+                    </td>
+
+                    <td>
+
+                        <img src="images3/gallery8.jpg"
+                             alt="Gallery Image 8">
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+    <!-- MUSIC SECTION -->
+
+    <section class="gallery-music">
+
+        <p class="music-label">
+            MY MUSIC COLLECTION
+        </p>
+
+        <h2>My Favourite Songs</h2>
+
+        <p class="music-description">
+            These are my favourite songs that I enjoy listening to.
+        </p>
+
+
+        <!-- MUSIC TABLE -->
+
+        <div class="music-table-wrapper">
+
+            <table class="music-table">
+
+                <tr>
+                    <th>No.</th>
+                    <th>Song Title</th>
+                    <th>Artist / Description</th>
+                    <th>Music Player</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+
+                    <td>Surat Cinta Untuk Starla</td>
+
+                    <td>
+                         Virgoun
+                    </td>
+
+                    <td>
+                        <audio controls>
+                            <source src="audio/gal1.mp3"
+                                    type="audio/mpeg">
+                        </audio>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+
+                    <td>Asal Kau bahagia</td>
+
+                    <td>
+                        Armada
+                    </td>
+
+                    <td>
+                        <audio controls>
+                            <source src="audio/gal2.mp3"
+                                    type="audio/mpeg">
+                        </audio>
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- PAGE NAVIGATION -->
+
+<div class="page-navigation">
+
+    <a href="moments.html">
+        ← Back
+    </a>
+
+    <a href="index.html">
+        🏠 Home
+    </a>
+
+    <a href="index.html">
+        Forward →
+    </a>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>
+        © 2026 My Personal Website | IML254
+    </p>
+
+</footer>
+
+
+<!-- IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close" id="popupClose">
+        &times;
+    </button>
+
+    <img id="popupImage"
+         src=""
+         alt="Popup Image">
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const popup = document.getElementById("imagePopup");
+    const popupImage = document.getElementById("popupImage");
+    const closeButton = document.getElementById("popupClose");
+
+    const images = document.querySelectorAll("main img");
+
+    images.forEach(function(image) {
+
+        image.classList.add("popup-image-trigger");
+
+        image.addEventListener("click", function() {
+
+            popupImage.src = this.src;
+            popupImage.alt = this.alt;
+
+            popup.classList.add("show");
+
+        });
+
+    });
+
+    closeButton.addEventListener("click", function() {
+
+        popup.classList.remove("show");
+
+    });
+
+    popup.addEventListener("click", function(event) {
+
+        if (event.target === popup) {
+            popup.classList.remove("show");
+        }
+
+    });
+
+    document.addEventListener("keydown", function(event) {
+
+        if (event.key === "Escape") {
+            popup.classList.remove("show");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

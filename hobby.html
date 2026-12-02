@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <div class="logo">My Personal Website</div>
+        <nav>
+            <a class="nav-link" href="index.html">🏠 Home</a>
+            <a class="nav-link" href="background.html">Background</a>
+            <a class="nav-link" href="education.html">Education</a>
+            <a class="nav-link" href="family.html">Family</a>
+            <a class="nav-link" href="friends.html">Friends</a>
+            <a class="nav-link active" href="hobby.html">Hobby</a>
+            <a class="nav-link" href="interest.html">Interest</a>
+            <a class="nav-link" href="gallery.html">Gallery</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+   <section class="hobby-hero">
+    <h1>My Favourite Hobby</h1>
+    <p>Discover the activities I enjoy.</p>
+</section>
+
+    <div class="content-container">
+        <div class="hobby-grid">
+            <div class="hobby-card">
+                <img src="images2/hobby1.jpg" alt="My Hobby">
+                <div class="card-content">
+                    <h2>My Favourite Hobby</h2>
+                    <p>I am really like to hiking and also go to waterfall.</p>
+                </div>
+            </div>
+
+            <div class="hobby-card">
+                <img src="images2/hobby2.jpg" alt="My Interest">
+                <div class="card-content">
+                    <h2>My Interests</h2>
+                    <p>when i am in a free time i am really like to reading some novel.</p>
+                </div>
+            </div>
+
+            <div class="hobby-card">
+                <img src="images2/hobby3.jpg" alt="Free Time">
+                <div class="card-content">
+                    <h2>Free Time</h2>
+                    <p>If i have nothing to do i will play a games.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div class="page-navigation">
+    <a href="friends.html">← Back</a>
+    <a href="index.html">🏠 Home</a>
+    <a href="interest.html">Forward →</a>
+</div>
+
+<footer class="footer">
+    <p>© 2026 My Personal Website | IML254</p>
+</footer>
+
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+        document.getElementById("popupImage").alt = this.alt;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <div class="logo">My Personal Website</div>
+        <nav>
+            <a class="nav-link" href="index.html">🏠 Home</a>
+            <a class="nav-link" href="background.html">Background</a>
+            <a class="nav-link active" href="education.html">Education</a>
+            <a class="nav-link" href="family.html">Family</a>
+            <a class="nav-link" href="friends.html">Friends</a>
+            <a class="nav-link" href="hobby.html">Hobby</a>
+            <a class="nav-link" href="interest.html">Interest</a>
+            <a class="nav-link" href="gallery.html">Gallery</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+   <section class="education-hero">
+    <h1>My Education</h1>
+    <p>Explore my educational journey.</p>
+</section>
+
+    <div class="content-container">
+        <div class="education-grid">
+
+            <div class="education-card">
+                <img src="images2/school1.jpg" alt="Primary School">
+                <div class="card-content">
+                    <span class="year">PRIMARY EDUCATION</span>
+                    <h2>Sekolah Kebangsaan Bukit Choras</h2>
+                    <p>I was Athlete of handball and also have been play for Kedah u12.</p>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <img src="images2/school2.jpg" alt="Secondary School">
+                <div class="card-content">
+                    <span class="year">SECONDARY EDUCATION</span>
+                    <h2>SMK Pendang</h2>
+                    <p>I have an experience playing in Rugby for 1 years.</p>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <img src="images2/school3.jpg" alt="University">
+                <div class="card-content">
+                    <span class="year">HIGHER EDUCATION</span>
+                    <h2>UiTM Merbok</h2>
+                    <p>The ambisious make me enter the university is to make myself more intelegent.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="content-card">
+            <h2>My Educational Goals</h2>
+            <p>My goal in the future is to learn a lot of thing and also make my parent proud.</p>
+        </div>
+    </div>
+</main>
+
+<div class="page-navigation">
+    <a href="background.html">← Back</a>
+    <a href="index.html">🏠 Home</a>
+    <a href="family.html">Forward →</a>
+</div>
+
+<footer class="footer">
+    <p>© 2026 My Personal Website | IML254</p>
+</footer>
+
+
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+        document.getElementById("popupImage").alt = this.alt;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>

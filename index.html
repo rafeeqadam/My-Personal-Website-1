@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <div class="logo">My Personal Website</div>
+        <nav>
+            <a class="nav-link active" href="index.html">🏠 Home</a>
+            <a class="nav-link" href="background.html">Background</a>
+            <a class="nav-link" href="education.html">Education</a>
+            <a class="nav-link" href="family.html">Family</a>
+            <a class="nav-link" href="friends.html">Friends</a>
+            <a class="nav-link" href="hobby.html">Hobby</a>
+            <a class="nav-link" href="interest.html">Interest</a>
+            <a class="nav-link" href="gallery.html">Gallery</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="home-hero">
+        <div class="hero-content">
+            <p class="hero-label">WELCOME TO MY PERSONAL WEBSITE</p>
+            <h1>My Life, My Story</h1>
+            <p>A personal journey filled with memories, experiences, dreams and meaningful moments.</p>
+            <a class="primary-button" href="#journey">Explore My Website ↓</a>
+        </div>
+    </section>
+ <div class="content-container">
+        <div class="profile-layout">
+            <div class="profile-image">
+                <img src="images3/profile1.jpg" alt="My Profile">
+            </div>
+
+            <div class="profile-text">
+
+ <h2>About Me</h2>
+                <p>Hello and welcome to my personal website. This section introduces my background and personal identity.</p>
+                <p>I believe that every person has a unique journey. This website is a place where I can share my experiences and memories.</p>
+
+                <div class="info-box">
+                    <p><strong>Name:</strong> MUHAMMAD RAFEEQ ADAM BIN MOHD RASHIDI</p>
+                    <p><strong>Age:</strong> 20</p>
+                    <p><strong>Institution:</strong> UiTM</p>
+                </div>
+            </div>
+        </div>
+
+    <section class="journey-section" id="journey">
+        <div class="section-heading">
+            <span class="small-label">DISCOVER MORE</span>
+            <h2>Choose Your Journey</h2>
+            <p>Click on any section to explore more.</p>
+        </div>
+
+        <div class="journey-grid">
+
+            <div class="journey-card">
+                <span class="journey-number">01</span>
+                <h3>Background</h3>
+                <p>Discover my personal background, identity and story.</p>
+                <a href="background.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">02</span>
+                <h3>Education</h3>
+                <p>Explore my educational journey and learning experiences.</p>
+                <a href="education.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">03</span>
+                <h3>Family Members</h3>
+                <p>Meet the people who are always important in my life.</p>
+                <a href="family.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">04</span>
+                <h3>Friends</h3>
+                <p>Discover the friendships that make my life meaningful.</p>
+                <a href="friends.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">05</span>
+                <h3>Hobby</h3>
+                <p>Explore my interests and favourite activities.</p>
+                <a href="hobby.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">06</span>
+                <h3>Interest</h3>
+                <p>The Things I am Really Like.</p>
+                <a href="interest.html">Explore More →</a>
+            </div>
+
+            <div class="journey-card">
+                <span class="journey-number">07</span>
+                <h3>Gallery</h3>
+                <p>Browse through my personal collection of photographs.</p>
+                <a href="gallery.html">Explore More →</a>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p> 2026 My Personal Website | IML254</p>
+</footer>
+
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+        document.getElementById("popupImage").alt = this.alt;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>

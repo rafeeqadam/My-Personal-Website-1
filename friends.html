@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <div class="logo">My Personal Website</div>
+        <nav>
+            <a class="nav-link" href="index.html">🏠 Home</a>
+            <a class="nav-link" href="background.html">Background</a>
+            <a class="nav-link" href="education.html">Education</a>
+            <a class="nav-link" href="family.html">Family</a>
+            <a class="nav-link active" href="friends.html">Friends</a>
+            <a class="nav-link" href="hobby.html">Hobby</a>
+           <a class="nav-link" href="interest.html">Interest</a>
+            <a class="nav-link" href="gallery.html">Gallery</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="friends-hero">
+    <h1>My Friends</h1>
+    <p>Memories and friendship that I cherish.</p>
+</section>
+
+    <div class="content-container">
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img src="images/friends1.jpg" alt="Friends">
+                <h3>My Friends</h3>
+                <p>People who make life more enjoyable.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/friends2.jpg" alt="Friendship">
+                <h3>Friendship</h3>
+                <p>Memories that we share together.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/friends3.jpg" alt="School Friends">
+                <h3>School Friends</h3>
+                <p>Friends from my school journey.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/friends4.jpg" alt="University Friends">
+                <h3>University Friends</h3>
+                <p>Friends from my university life.</p>
+            </div>
+
+        <div class="content-card">
+            <h2>Friendship Means Everything</h2>
+            <p>Friendship is about trust, support, laughter and creating unforgettable memories.</p>
+        </div>
+    </div>
+</main>
+
+<div class="page-navigation">
+    <a href="family.html">← Back</a>
+    <a href="index.html">🏠 Home</a>
+    <a href="hobby.html">Forward →</a>
+</div>
+
+<footer class="footer">
+    <p>© 2026 My Personal Website | IML254</p>
+</footer>
+
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+        document.getElementById("popupImage").alt = this.alt;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
